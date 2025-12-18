@@ -1,0 +1,47 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <ImageView
+            android:id="@+id/cityImagePreview"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/ic_default_city"
+            android:contentDescription="City Image"
+            android:layout_marginBottom="16dp"
+            android:background="@color/gray"
+            android:clickable="true"
+            android:focusable="true" />
+
+        <EditText
+            android:id="@+id/cityNameInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="City Name"/>
+
+        <EditText
+            android:id="@+id/cityCountryInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Country"/>
+
+        <EditText
+            android:id="@+id/cityDescInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Description"/>
+
+        <EditText
+            android:id="@+id/cityFunFactInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Fun Fact"/>
+    </LinearLayout>
+</ScrollView>

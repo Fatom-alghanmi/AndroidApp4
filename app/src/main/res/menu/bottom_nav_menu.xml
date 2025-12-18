@@ -1,0 +1,14 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_categories"
+        android:title="Categories"
+        android:icon="@drawable/ic_categories"/>
+    <item
+        android:id="@+id/nav_fav"
+        android:title="Favorites"
+        android:icon="@drawable/ic_favorite"/>
+    <item
+        android:id="@+id/nav_add_city"
+        android:title="Add City"
+        android:icon="@drawable/ic_add"/>
+</menu>
